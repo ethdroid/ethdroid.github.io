@@ -635,6 +635,10 @@ section { padding: var(--pad-section) 0; }
   margin-bottom: 4rem;
   border-bottom: 1px solid var(--hairline);
 }
+/* The table carries more columns than the prose needs, so let it run a bit
+   wider than the article measure rather than shrinking the type. */
+.scoreboard-section .container-narrow { max-width: 960px; }
+
 .scoreboard__head {
   margin-bottom: 1.75rem;
 }
